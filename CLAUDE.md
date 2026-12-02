@@ -7,7 +7,7 @@
 `RCSS`→`RS-CSS`へGitHub上でrename済み。`aruaru.pro`向けのフロント基盤
 整備に合わせた`RFrontEnd`傘下のネーミング統一の一環(`RS-HTML`・
 `RS-GraphQL`・`RS-Node.js`も同時に改称)。crate名(`rcss3`)は依存関係の
-広さ(`RS-BootStrap`・`RS-React`から利用)に対して名前変更の効果が薄い
+広さ(`RBootStrap`・`RS-React`から利用)に対して名前変更の効果が薄い
 ため今回は見送り、path参照のみ更新した。以下の記述内の`RCSS`表記は
 改称前の履歴として残す。
 
