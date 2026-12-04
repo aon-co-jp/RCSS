@@ -10,3 +10,8 @@
 ## 完成まで作り切る方針 / Finish everything policy (2026-11-27)
 **日本語**: 全リポジトリで、**未確認は自動で確認し、未実施は実施し、未了は完成させる**(確認を求めず進める)。使用頻度が低いと判断される機能や、**1から作り直す大規模開発になる内容でも、やめずに最後まで開発・TEST・DEBUGする**(別の方式で済ませない、後回しにしない)。進め方: 調査(英語・日本語の検索とGitHub) → 設計 → 実装 → 実機/実データで確認 → 失敗は原因を直して再試験 → README・CLAUDE・PORTING・POLICY を日英で更新 → push。「できた」と書くのは実測した範囲だけ、確認できなかった所は「未確認」と正直に書く。例外(確認を取る): 元に戻せない削除、秘密の公開、所有者の認証・決済・実機操作が要るもの、利用者のシステム設定の変更。
 **English**: In every repository, **verify what is unverified, do what is not yet done, and finish what is unfinished** automatically, without asking. Even features that look rarely used, or work that means **a large rewrite from scratch, are developed, tested and debugged to the end** (no substituting another approach, no postponing). Method: research (English and Japanese search plus GitHub) -> design -> implement -> verify on real devices or data -> fix causes and retest on failure -> update README, CLAUDE, PORTING and POLICY in Japanese and English -> push. Write "done" only for what was measured, and say "unverified" honestly for the rest. Exceptions that still need confirmation: irreversible deletions, publishing secrets, anything needing the owner's authentication, payment or real-device actions, and changes to the user's system settings.
+## 2026-12-04 serialize モジュールの公開漏れを修正 / Exported the serialize module
+
+**日本語**: `src/serialize.rs`(`Vec<Rule>` を CSS の文字列にする)が `lib.rs` に宣言されておらず使えませんでした。公開しました。`cargo test` は49件成功。pl2pl の `--css rcss` / `--ui rbootstrap` が使います。
+
+**English**: `src/serialize.rs` (turns `Vec<Rule>` into CSS text) was not declared in `lib.rs` and could not be used; it is now exported. 49 tests pass under `cargo test`. Used by pl2pl `--css rcss` / `--ui rbootstrap`.

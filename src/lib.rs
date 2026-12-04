@@ -16,10 +16,12 @@ pub mod cascade;
 pub mod media;
 pub mod parser;
 pub mod selector;
+pub mod serialize;
 
 pub use cascade::{compute_style, style_to_string, ComputedStyle};
 pub use media::{media_query_matches, parse_media_query, MediaContext, MediaQuery, MediaType};
 pub use parser::{parse_stylesheet, Declaration, Rule};
+pub use serialize::{media_query_to_string, selector_to_string, stylesheet_to_string};
 pub use selector::{
     matches, matches_selector, parse_selector, selector_specificity, specificity, Combinator, CompoundSelector,
     ElementLike, Selector, SelectorSegment, SimplePart,
