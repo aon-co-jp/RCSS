@@ -27,3 +27,13 @@ Dynamic, request-dependent pages run on the native server with Hyper + Tokio. St
 Report parsing and browser layout coverage separately.
 
 構文解析とブラウザーのレイアウトの検証範囲を区別します。
+
+## RCSS — design review / 設計審査
+
+Check style leakage, missing dynamic classes and compressed CSS size before selecting a default.
+
+スタイルの漏れ、動的クラスの欠落、圧縮後の CSS サイズを調べてから標準方式を決めます。
+
+Use one versionless Cosmo graph with trusted operations or generated ConnectRPC. No REST. Before subgraph or Protobuf deployment, run `wgc subgraph check` in CI. Deprecate fields and verify zero usage before removal.
+
+通信には Cosmo の単一グラフと許可済み操作または生成した ConnectRPC を使い、REST と版別経路は設けません。サブグラフや Protobuf の配備前に CI で `wgc subgraph check` を実行します。項目は非推奨化し、利用ゼロを確認してから削除します。

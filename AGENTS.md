@@ -13,3 +13,13 @@ Report parsing and browser layout coverage separately.
 構文解析とブラウザーのレイアウトの検証範囲を区別します。
 
 Keep API changes backward compatible and versionless. Do not introduce REST. Report checks run and checks skipped. Keep existing translations aligned. Ask before adding README.japan.md.
+
+## RCSS — proposal review / 設計案の確認
+
+Check style leakage, missing dynamic classes and compressed CSS size before selecting a default.
+
+スタイルの漏れ、動的クラスの欠落、圧縮後の CSS サイズを調べてから標準方式を決めます。
+
+Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 Maintain existing README translations together. / 既存の各言語版 README を同期します。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
