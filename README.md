@@ -171,3 +171,11 @@ Parse a rule with duplicate declarations. Compare declaration order and errors b
 同じプロパティを複数回宣言した規則を解析します。宣言順とエラーを比較してからブラウザーの計算済みスタイルを確認します。
 
 [PORTING.md](PORTING.md) · [POLICY.md](POLICY.md) · [AGENTS.md](AGENTS.md)
+
+## Design proposal / 設計案
+
+Compare build-time utility extraction with scoped styles on two components sharing a class name. Include a class chosen at runtime.
+
+同名クラスを持つ2部品でビルド時のユーティリティ抽出とスコープ付きスタイルを比較します。実行時に選ぶクラスも含めます。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)

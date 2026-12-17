@@ -274,3 +274,11 @@ Report parsing and browser layout coverage separately.
 構文解析とブラウザーのレイアウトの検証範囲を区別します。
 
 Use the checks in [AGENTS.md](AGENTS.md) for Claude, ChatGPT and Codex. / Claude、ChatGPT、Codex で同じ確認手順を使います。
+
+## RCSS — proposal review / 設計案の確認
+
+Check style leakage, missing dynamic classes and compressed CSS size before selecting a default.
+
+スタイルの漏れ、動的クラスの欠落、圧縮後の CSS サイズを調べてから標準方式を決めます。
+
+Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 [AGENTS.md](AGENTS.md)

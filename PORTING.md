@@ -29,3 +29,15 @@ Parse a rule with duplicate declarations. Compare declaration order and errors b
 同じプロパティを複数回宣言した規則を解析します。宣言順とエラーを比較してからブラウザーの計算済みスタイルを確認します。
 
 Record the revision, environment, expected and actual results. / 対象コミット、環境、期待値、実測値を記録します。
+
+## RCSS — proposed migration trial / 移行試験案
+
+Compare build-time utility extraction with scoped styles on two components sharing a class name. Include a class chosen at runtime.
+
+Check style leakage, missing dynamic classes and compressed CSS size before selecting a default.
+
+同名クラスを持つ2部品でビルド時のユーティリティ抽出とスコープ付きスタイルを比較します。実行時に選ぶクラスも含めます。
+
+スタイルの漏れ、動的クラスの欠落、圧縮後の CSS サイズを調べてから標準方式を決めます。
+
+[Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
