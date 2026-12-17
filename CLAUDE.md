@@ -266,3 +266,11 @@
 **日本語**: `src/serialize.rs`(`Vec<Rule>` を CSS の文字列にする)が `lib.rs` に宣言されておらず使えませんでした。公開しました。`cargo test` は49件成功。pl2pl の `--css rcss` / `--ui rbootstrap` が使います。
 
 **English**: `src/serialize.rs` (turns `Vec<Rule>` into CSS text) was not declared in `lib.rs` and could not be used; it is now exported. 49 tests pass under `cargo test`. Used by pl2pl `--css rcss` / `--ui rbootstrap`.
+
+## RCSS — shared review / 共通レビュー
+
+Report parsing and browser layout coverage separately.
+
+構文解析とブラウザーのレイアウトの検証範囲を区別します。
+
+Use the checks in [AGENTS.md](AGENTS.md) for Claude, ChatGPT and Codex. / Claude、ChatGPT、Codex で同じ確認手順を使います。
