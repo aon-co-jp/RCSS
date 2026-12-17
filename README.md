@@ -179,3 +179,15 @@ Compare build-time utility extraction with scoped styles on two components shari
 同名クラスを持つ2部品でビルド時のユーティリティ抽出とスコープ付きスタイルを比較します。実行時に選ぶクラスも含めます。
 
 [Reaxt](https://github.com/aon-co-jp/Reaxt/blob/main/HYBRID.md) · [Rnpm](https://github.com/aon-co-jp/Rnpm)
+
+## Open choice / 未決の選択肢
+
+Utility classes reuse styles but extraction can miss dynamic names. Scoped CSS isolates rules but can repeat declarations.
+
+ユーティリティは再利用しやすく、動的クラスの抽出漏れが課題です。スコープ付き CSS は規則を隔離できますが宣言が重複し得ます。
+
+**Trial proposal / 試行案**
+
+Trial utilities for layout and scoped rules for custom motion. Compare compressed size and visual regressions.
+
+配置はユーティリティ、固有の動きはスコープ付きで試し、圧縮サイズと表示崩れを比較します。

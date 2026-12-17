@@ -282,3 +282,11 @@ Check style leakage, missing dynamic classes and compressed CSS size before sele
 スタイルの漏れ、動的クラスの欠落、圧縮後の CSS サイズを調べてから標準方式を決めます。
 
 Check [PORTING.md](PORTING.md) and [POLICY.md](POLICY.md). Keep proposals separate from measured results. / 設計案と実測結果を区別します。 [AGENTS.md](AGENTS.md)
+
+## Open choice / 未決の選択肢
+
+Compare a single approach with a hybrid and selective reuse. Explain the added maintenance cost for solo and team projects. Keep the following trial provisional. / 単独採用、併用、長所だけを取り入れる案を比較し、個人・チーム別に保守負担を示します。以下は未決の試行案です。
+
+Trial utilities for layout and scoped rules for custom motion. Compare compressed size and visual regressions.
+
+配置はユーティリティ、固有の動きはスコープ付きで試し、圧縮サイズと表示崩れを比較します。
